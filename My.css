@@ -21,9 +21,8 @@ body {
     overflow: hidden;
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
     max-width: 400px;  
-    margin: 0 auto;    
-    margin-top: 170px; 
-     transform: scale(1.2);
+    margin: 20px auto;    
+     margin-top: 170px; 
      margin-left: 50px;
     
 
@@ -59,9 +58,12 @@ body {
     margin-top: 30px;
 }
 .home-icons i{
-   font-size: 24px;
+   font-size: clamp(18px, 4vw, 28px); 
    color: #a6a6a6;
    margin-top: 10px;
+   
+   
+   
     
 }
 .home-icons i:hover{
@@ -228,6 +230,10 @@ body {
     font-size: 18px;
    
 }
+.container-fluid {
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
 @media (max-width: 768px) {
   .home {
     flex-direction: column;
@@ -245,7 +251,13 @@ body {
     font-size: 24px;
   }
   .form button {
-    width: 100%;
+    width: 40%;
+  }
+}
+@media (max-width: 767px) {
+  .home-icons ul  {
+    justify-content: center;
+    
   }
 }
 
